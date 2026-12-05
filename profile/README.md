@@ -4,18 +4,14 @@
 -->
 
 <p align="center">
-  <img src="banner-2026.png" alt="Mirmire — Retro game launcher for Android handhelds, phones and TVs" width="960" />
-</p>
-
-<p align="center">
-  <img src="icon.png" alt="" width="72" height="72" />
+  <img src="banner-2026.png" alt="Mirmire: a retro game launcher for Android handhelds, phones and TVs" width="960" />
 </p>
 
 <h1 align="center">Mirmire</h1>
 
 <p align="center">
   <strong>Early dawn for your game library.</strong><br />
-  A controller-first Android launcher for ROMs on network storage — built for handhelds, phones, and TVs.
+  A retro game launcher for Android handhelds, phones and TVs that plays your whole library straight from your NAS.
 </p>
 
 <p align="center">
@@ -29,83 +25,77 @@
 <p align="center">
   <a href="https://github.com/Mirmire-Launcher/mirmire/releases/latest"><strong>Get the APK</strong></a>
   ·
-  <a href="https://github.com/Mirmire-Launcher/mirmire">Releases &amp; notes</a>
+  <a href="https://mirmire-launcher.github.io/mirmire/">Website</a>
+  ·
+  <a href="https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/GUIDE.md">User guide</a>
+  ·
+  <a href="https://mirmire-launcher.github.io/mirmire/catalog.html">Plugins</a>
+  ·
+  <a href="https://mirmire-launcher.github.io/mirmire/theme-maker/">Theme Studio</a>
+</p>
+
+<p align="center">
+  <img src="screenshots/01-consoles.jpg" alt="Mirmire's consoles, with the selected console's games and a strip of every console in the library" width="96%" />
+</p>
+<p align="center">
+  <img src="screenshots/02-home.jpg" alt="Home page with clock, Pixel Pal, the game to continue and the library" width="48%" />
+  &nbsp;
+  <img src="screenshots/03-games-list.jpg" alt="Games list with a video preview" width="48%" />
 </p>
 
 ---
 
-### Screenshots
+### What it does
+
+**Mirmire** means *early dawn* in Nepali: a quiet start before a long session. Your games stay on your own storage; Mirmire downloads one when you press Play, sets up the emulator, syncs your saves and frees the space again later.
+
+| | |
+|:---|:---|
+| 📡 **Your NAS is the library** | SMB, SFTP, WebDAV, FTP, RomM, and Google Drive, Dropbox or OneDrive through rclone. Away from home through Tailscale. |
+| ⚙️ **Emulators set up for you** | RetroArch cores, hotkeys and picture settings, standalone emulators up to PS3 and Xbox 360, and a BIOS checker. |
+| 🔄 **Saves that follow you** | Stop on the phone, continue on the handheld from the same moment. Conflicts ask which save to keep. |
+| 🧹 **A clean library** | One version of each game, checked against No-Intro, with artwork, videos, manuals and maps. |
+| 🚀 **Native ports and patches** | Recompiled games installed and fed your own copy; translations and romhacks from IPS, UPS and BPS files. |
+| 🧱 **A Home page you build** | Widgets for your games, your day and your home servers, and Pixel Pal, with optional AI hints and chat. |
+| 🧩 **22 plugins** | Pi-hole, Home Assistant, Jellyfin, Plex, Proxmox, Uptime Kuma, Steam and more, one press to install. |
+| 📺 **Big Picture** | A full-screen home for the TV in eight styles, two of them in 3D. |
+| 🪟 **Two screens** | Dual-screen handhelds, a TV as the main screen, or a spare phone as the second screen. |
+| 👨‍👩‍👧 **Profiles and parental controls** | Each player's own saves, with age ratings, daily play time and a parent PIN. |
+| 🎨 **Themes** | 15 built in, a catalog of more, and Theme Studio to make your own in the browser. |
+| 🏆 **And more** | RetroAchievements, PC game streaming, stick lights, Home Assistant scenes, a controller mapper, backups. |
+
+37 consoles and computers, from the Atari 2600 to the PlayStation 3. [See everything](https://github.com/Mirmire-Launcher/mirmire#readme)
 
 <p align="center">
-  <img src="screenshots/01-games-list.jpg" alt="Games list with a video preview" width="96%" />
+  <img src="screenshots/04-grid.jpg" alt="Cover grid" width="48%" />
+  &nbsp;
+  <img src="screenshots/05-details.jpg" alt="A game's page" width="48%" />
 </p>
 <p align="center">
-  <img src="screenshots/02-home.jpg" alt="Home page with clock, Pixel Pal, continue playing and achievements" width="48%" />
+  <img src="screenshots/06-big-picture-crossbar.jpg" alt="Big Picture in the Crossbar style" width="48%" />
   &nbsp;
-  <img src="screenshots/03-pixel-pal.jpg" alt="Pixel Pal with AI hints" width="48%" />
+  <img src="screenshots/07-big-picture-shelves.jpg" alt="Big Picture in the Shelves style: games in their boxes on a shelf" width="48%" />
+</p>
+<p align="center">
+  <img src="screenshots/08-spotlight.jpg" alt="Spotlight" width="48%" />
+  &nbsp;
+  <img src="screenshots/09-showcase.jpg" alt="Showcase" width="48%" />
 </p>
 <p align="center">
   <img src="screenshots/12-home-welcome.jpg" alt="Pixel Pal welcoming you back after a game" width="48%" />
   &nbsp;
   <img src="screenshots/13-pal-chat.jpg" alt="Chat with Pixel Pal over a running game" width="48%" />
 </p>
-<p align="center">
-  <img src="screenshots/05-consoles.jpg" alt="Console carousel" width="48%" />
-  &nbsp;
-  <img src="screenshots/06-showcase.jpg" alt="Showcase game carousel" width="48%" />
-</p>
-<p align="center">
-  <img src="screenshots/07-grid.jpg" alt="Cover grid" width="48%" />
-  &nbsp;
-  <img src="screenshots/08-details.jpg" alt="Game details" width="48%" />
-</p>
-<p align="center">
-  <img src="screenshots/09-sync.jpg" alt="Settings: Sync and backup" width="48%" />
-  &nbsp;
-  <img src="screenshots/04-settings-ai.jpg" alt="Settings: AI" width="48%" />
-</p>
-<p align="center">
-  <img src="screenshots/11-big-picture.jpg" alt="Big Picture for TVs" width="48%" />
-  &nbsp;
-  <img src="screenshots/10-dual-screen.jpg" alt="Dual-screen handheld layout" width="34%" />
-</p>
-
-<p align="center">
-  <sub>Games list · Home · Pixel Pal · Welcome back · Chat in-game · Consoles · Showcase · Grid · Details · Sync &amp; backup · AI · Big Picture · Dual screen</sub>
-</p>
-
----
-
-### Why Mirmire
-
-**Mirmire** means *early dawn* in Nepali — a quiet start before a long session. Keep your library on a NAS or server (or Drive/Dropbox via rclone), browse with a gamepad, scrape artwork lightly, sync saves, and launch into the emulator you already use.
-
-| | |
-|:---|:---|
-| **Network libraries** | SMB, WebDAV, FTP, SFTP, RomM, and **rclone** for Google Drive / Dropbox / OneDrive; away from home through Tailscale |
-| **Local ↔ storage** | Download on Play; upload local-only copies back to the NAS when missing |
-| **Built for pads & TVs** | Focus-first UI, Showcase / grid / list layouts, Steam Deck–friendly chrome |
-| **Emulator defaults** | DuckStation, Mupen64Plus FZ, WatermelonDS, ARMSX2 and friends when installed |
-| **Themes** | First Light bundled; import ZIPs and console icon packs |
-| **RetroAchievements** | Progress in the UI when you connect your account |
-| **Saves** | Sync with your storage or through Syncthing; conflicts ask which save to keep |
-| **BIOS checker** | Every file each emulator needs, checked by checksum, with the folder it belongs in |
-| **Parental controls** | Age ratings, daily play time and a parent PIN for children's profiles |
-| **PC streaming** | Moonlight, Artemis and Steam Link games in their own Streaming console |
-| **Home Assistant** | Lights and scenes that follow what you play |
-| **Bring your library** | Favorites, play time and collections from Pegasus and LaunchBox |
-| **Pixel Pal & AI** | Companion on Home; optional tips, chat, and overlay while you play |
-| **3D Big Picture** | Optional [Mirmire Cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche): consoles in 3D, games on their discs and cartridges, built on [Cartouche](https://github.com/Hakimba/cartouche) by Hakimba |
 
 ---
 
 ### Start here
 
-1. Install the latest **[release APK](https://github.com/Mirmire-Launcher/mirmire/releases/latest)** on your Android device  
-2. Add a library (network share or server) and let it scan  
-3. Pick a theme under **Look**, map a player for each system, and play  
+1. Install the latest **[release APK](https://github.com/Mirmire-Launcher/mirmire/releases/latest)** on your Android device (Android 8.0 or later).
+2. Follow the guided setup: connect your library, pick a theme, set up RetroArch.
+3. Press Play. The **[User guide](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/GUIDE.md)** covers everything after that.
 
-Updates can be installed from **Settings → System → App updates** once a build is published here.
+Updates install from **Settings › System › App updates**.
 
 ---
 
@@ -113,8 +103,19 @@ Updates can be installed from **Settings → System → App updates** once a bui
 
 | Repo | What it is |
 |:---|:---|
-| **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | Public downloads — signed APKs and release notes |
-| **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | Mirmire Cartouche, the 3D Big Picture: a GPL fork of [Cartouche](https://github.com/Hakimba/cartouche), source and APKs |
+| **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | The launcher: signed APKs, release notes, the user guide and the [website](https://mirmire-launcher.github.io/mirmire/) |
+| **[mirmire-plugins](https://github.com/Mirmire-Launcher/mirmire-plugins)** | The plugin catalog: widgets for the Home page and Big Picture styles. Add yours with a pull request. |
+| **[mirmire-themes](https://github.com/Mirmire-Launcher/mirmire-themes)** | The catalog of themes and console icon packs. Add yours with a pull request. |
+| **[mirmire-dashboard](https://github.com/Mirmire-Launcher/mirmire-dashboard)** | Mirmire Dashboard: the Home page and its plugins as a light dashboard and home screen for your homelab, without the games |
+| **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | Mirmire Cartouche, the 3D Big Picture: a GPL fork of [Cartouche](https://github.com/Hakimba/cartouche) by Hakimba, source and APKs |
+
+### Make something
+
+| | |
+|:---|:---|
+| 🎨 **A theme or icon pack** | [Theme Studio](https://mirmire-launcher.github.io/mirmire/theme-maker/) builds one in your browser with a live preview. [How](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/CREATING.md) |
+| 🧩 **A widget plugin** | A small web page with a `plugin.json`. [Make plugins](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/PLUGINS.md) |
+| 📺 **A Big Picture** | A plugin that fills the screen, or a separate app in Godot or any engine. [Make a Big Picture app](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/BRIDGE.md) |
 
 ---
 
