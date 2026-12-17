@@ -32,6 +32,8 @@
   <a href="https://mirmire-launcher.github.io/mirmire/catalog.html">Plugins</a>
   ·
   <a href="https://mirmire-launcher.github.io/mirmire/theme-maker/">Theme Studio</a>
+  ·
+  <a href="https://github.com/Mirmire-Launcher/mirmire-dock">Mirmire Dock</a>
 </p>
 
 <p align="center">
@@ -89,6 +91,21 @@
 
 ---
 
+### New: Mirmire Dock, on your computer
+
+**[Mirmire Dock](https://github.com/Mirmire-Launcher/mirmire-dock)** is Mirmire's companion for macOS, Windows and Linux, free and in beta. Pair a handheld over Wi-Fi, then choose what goes on it, sync its saves and BIOS files, change its settings, back it up and update it and its emulators, all from your desk. **[Download Mirmire Dock](https://github.com/Mirmire-Launcher/mirmire-dock/releases)**
+
+<p align="center">
+  <img src="screenshots/14-dock-library.jpg" alt="Mirmire Dock's library: the best-rated games with their art, each tagged with the handhelds it is on" width="96%" />
+</p>
+<p align="center">
+  <img src="screenshots/15-dock-device.jpg" alt="A Retroid Pocket 5's page in Mirmire Dock: its photo, battery, hardware and storage" width="48%" />
+  &nbsp;
+  <img src="screenshots/16-dock-tools.jpg" alt="The handheld's processor, graphics, memory, storage, temperature and battery, live in Mirmire Dock" width="48%" />
+</p>
+
+---
+
 ### Start here
 
 1. Install the latest **[release APK](https://github.com/Mirmire-Launcher/mirmire/releases/latest)** on your Android device (Android 8.0 or later).
@@ -106,6 +123,7 @@ Updates install from **Settings › System › App updates**.
 | **[mirmire](https://github.com/Mirmire-Launcher/mirmire)** | The launcher: signed APKs, release notes, the user guide and the [website](https://mirmire-launcher.github.io/mirmire/) |
 | **[mirmire-plugins](https://github.com/Mirmire-Launcher/mirmire-plugins)** | The plugin catalog: widgets for the Home page and Big Picture styles. Add yours with a pull request. |
 | **[mirmire-themes](https://github.com/Mirmire-Launcher/mirmire-themes)** | The catalog of themes and console icon packs. Add yours with a pull request. |
+| **[mirmire-dock](https://github.com/Mirmire-Launcher/mirmire-dock)** | Mirmire Dock, the companion for macOS, Windows and Linux: your library and your handhelds from your computer |
 | **[mirmire-dashboard](https://github.com/Mirmire-Launcher/mirmire-dashboard)** | Mirmire Dashboard: the Home page and its plugins as a light dashboard and home screen for your homelab, without the games |
 | **[mirmire-cartouche](https://github.com/Mirmire-Launcher/mirmire-cartouche)** | Mirmire Cartouche, the 3D Big Picture: a GPL fork of [Cartouche](https://github.com/Hakimba/cartouche) by Hakimba, source and APKs |
 
