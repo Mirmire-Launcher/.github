@@ -33,7 +33,7 @@
   ·
   <a href="https://mirmire-launcher.github.io/mirmire/theme-maker/">Theme Studio</a>
   ·
-  <a href="https://github.com/Mirmire-Launcher/mirmire-dock">Mirmire Dock</a>
+  <a href="https://mirmire-launcher.github.io/mirmire-dock/">Mirmire Dock</a>
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@
 
 ### New: Mirmire Dock, on your computer
 
-**[Mirmire Dock](https://github.com/Mirmire-Launcher/mirmire-dock)** is Mirmire's companion for macOS, Windows and Linux, free and in beta. Pair a handheld over Wi-Fi, then choose what goes on it, sync its saves and BIOS files, change its settings, back it up and update it and its emulators, all from your desk. **[Download Mirmire Dock](https://github.com/Mirmire-Launcher/mirmire-dock/releases)**
+**[Mirmire Dock](https://mirmire-launcher.github.io/mirmire-dock/)** is Mirmire's companion for macOS, Windows and Linux, free and in beta. Pair a handheld over Wi-Fi, then choose what goes on it, sync its saves and BIOS files, change its settings, back it up and update it and its emulators, all from your desk. **[Download Mirmire Dock](https://github.com/Mirmire-Launcher/mirmire-dock/releases)**
 
 <p align="center">
   <img src="screenshots/14-dock-library.jpg" alt="Mirmire Dock's library: the best-rated games with their art, each tagged with the handhelds it is on" width="96%" />
