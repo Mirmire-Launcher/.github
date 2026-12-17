@@ -59,8 +59,8 @@
 | 🧹 **A clean library** | One version of each game, checked against No-Intro, with artwork, videos, manuals and maps. |
 | 🚀 **Native ports and patches** | Recompiled games installed and fed your own copy; translations and romhacks from IPS, UPS and BPS files. |
 | 🧱 **A Home page you build** | Widgets for your games, your day and your home servers, and Pixel Pal, with optional AI hints and chat. |
-| 🧩 **22 plugins** | Pi-hole, Home Assistant, Jellyfin, Plex, Proxmox, Uptime Kuma, Steam and more, one press to install. |
-| 📺 **Big Picture** | A full-screen home for the TV in eight styles, two of them in 3D. |
+| 🧩 **26 plugins** | Pi-hole, Home Assistant, Jellyfin, Plex, Proxmox, Uptime Kuma, Steam and more, one press to install. |
+| 📺 **Big Picture** | A full-screen home for the TV in ten styles, two of them in 3D. |
 | 🪟 **Two screens** | Dual-screen handhelds, a TV as the main screen, or a spare phone as the second screen. |
 | 👨‍👩‍👧 **Profiles and parental controls** | Each player's own saves, with age ratings, daily play time and a parent PIN. |
 | 🎨 **Themes** | 15 built in, a catalog of more, and Theme Studio to make your own in the browser. |
